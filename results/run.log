@@ -1,0 +1,100 @@
+18:34:29 | INFO    | ======================================================================
+18:34:29 | INFO    |   ASCP-RAG Final — Full SQuAD 2.0 Evaluation
+18:34:29 | INFO    | ======================================================================
+18:34:29 | INFO    |   Started : 2026-10-30 18:34:29
+18:34:29 | INFO    |   LLM     : ollama / qwen2.5:3b
+18:34:29 | INFO    |   Dataset : SQuAD 2.0 (USE_ALL=True)
+18:34:29 | INFO    |   Seed    : 42
+18:34:29 | INFO    | 
+18:34:29 | INFO    | ------------------------------------------------------------
+18:34:29 | INFO    |   Step 1: Loading SQuAD 2.0 Dataset
+18:34:29 | INFO    | ------------------------------------------------------------
+18:34:30 | INFO    |   Samples : 11,873
+18:34:30 | INFO    |   KB size : 1,204 passages
+18:34:30 | INFO    | 
+18:34:30 | INFO    | ------------------------------------------------------------
+18:34:30 | INFO    |   Step 2: Building FAISS + BM25 Indices
+18:34:30 | INFO    | ------------------------------------------------------------
+18:34:30 | INFO    | No device provided, using cpu
+18:34:30 | INFO    | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+18:34:31 | INFO    | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+18:34:31 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:32 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+18:34:33 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+18:34:33 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:34 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+18:34:35 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:35 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+18:34:35 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:35 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+18:34:35 | INFO    | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+18:34:35 | INFO    | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+18:34:36 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:36 | INFO    | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+18:34:36 | INFO    | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+18:34:37 | INFO    | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+18:34:42 | INFO    | 
+18:34:42 | INFO    | ------------------------------------------------------------
+18:34:42 | INFO    |   Step 3: Retrieving top-5 docs for 11,873 queries
+18:34:42 | INFO    | ------------------------------------------------------------
+18:43:17 | INFO    |   [OK] Retrieval complete
+18:43:17 | INFO    | 
+18:43:17 | INFO    | ------------------------------------------------------------
+18:43:17 | INFO    |   Step 4: Extracting 8-D Sufficiency Features
+18:43:17 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   Feature matrix shape: (11873, 8)
+18:44:46 | INFO    |     max_similarity             mean=0.557  std=0.121  min=0.201  max=0.894
+18:44:46 | INFO    |     mean_similarity            mean=0.436  std=0.112  min=0.131  max=0.775
+18:44:46 | INFO    |     similarity_gap             mean=0.088  std=0.080  min=0.000  max=0.476
+18:44:46 | INFO    |     query_term_coverage        mean=0.842  std=0.172  min=0.000  max=1.000
+18:44:46 | INFO    |     entity_overlap             mean=0.749  std=0.208  min=0.000  max=1.000
+18:44:46 | INFO    |     doc_consistency            mean=0.421  std=0.155  min=0.005  max=0.811
+18:44:46 | INFO    |     retrieval_entropy          mean=0.795  std=0.179  min=0.070  max=1.000
+18:44:46 | INFO    |     bm25_dense_agreement       mean=0.630  std=0.241  min=0.000  max=1.000
+18:44:46 | INFO    | 
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   Step 5: Training Sufficiency Classifier (5-Fold CV)
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   CV Accuracy : 0.6062
+18:44:46 | INFO    |   CV AUROC    : 0.6412
+18:44:46 | INFO    |   CV AUPRC    : 0.6215
+18:44:46 | INFO    |   CV F1       : 0.6134
+18:44:46 | INFO    |   Feature importances (sorted):
+18:44:46 | INFO    |     mean_similarity          : 2.4689
+18:44:46 | INFO    |     max_similarity           : 2.0081
+18:44:46 | INFO    |     retrieval_entropy        : 0.6634
+18:44:46 | INFO    |     entity_overlap           : 0.4559
+18:44:46 | INFO    |     doc_consistency          : 0.3358
+18:44:46 | INFO    |     similarity_gap           : 0.2760
+18:44:46 | INFO    |     query_term_coverage      : 0.2019
+18:44:46 | INFO    |     bm25_dense_agreement     : 0.0732
+18:44:46 | INFO    | 
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   Step 6: Calibration Analysis
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   ECE         : 0.0094
+18:44:46 | INFO    |   Brier Score : 0.2349
+18:44:46 | INFO    | 
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:46 | INFO    |   Step 7: Running All Systems
+18:44:46 | INFO    | ------------------------------------------------------------
+18:44:50 | INFO    | 
+  Pre-generating candidate responses with 8 concurrent workers ...

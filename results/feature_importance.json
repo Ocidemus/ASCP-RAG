@@ -1,0 +1,10 @@
+{
+  "max_similarity": 1.5739440280202313,
+  "mean_similarity": 1.2784228885496862,
+  "similarity_gap": 0.18164210428464098,
+  "query_term_coverage": 0.7115889831205955,
+  "entity_overlap": 0.3744782753385416,
+  "doc_consistency": 0.22494788345628422,
+  "retrieval_entropy": 0.917137969188731,
+  "bm25_dense_agreement": 0.18801262196617166
+}

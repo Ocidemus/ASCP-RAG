@@ -1,0 +1,82 @@
+{
+  "Naive RAG": {
+    "exact_match": 0.49254611302956286,
+    "f1_score": 0.5397495683245219,
+    "selective_em": 0.49254611302956286,
+    "selective_f1": 0.5397495683245234,
+    "coverage": 1.0,
+    "selective_risk": 0.5074538869704371,
+    "hallucination_rate": 0.525056851680283,
+    "auroc": 0.6428744173139065,
+    "auprc": 0.6237528001939887,
+    "avg_latency_ms": 0.050545742806333664,
+    "avg_tokens": 646.5862882169629,
+    "n_answered": 11873,
+    "n_total": 11873
+  },
+  "Threshold RAG": {
+    "exact_match": 0.5242988292765097,
+    "f1_score": 0.5658509864370828,
+    "selective_em": 0.48735315906445126,
+    "selective_f1": 0.5395649023142643,
+    "coverage": 0.7958392992504001,
+    "selective_risk": 0.5126468409355487,
+    "hallucination_rate": 0.48364906339295166,
+    "auroc": 0.6428744173139065,
+    "auprc": 0.6237528001939887,
+    "avg_latency_ms": 0.031478622071535976,
+    "avg_tokens": 511.8213593868441,
+    "n_answered": 9449,
+    "n_total": 11873
+  },
+  "Self-RAG": {
+    "exact_match": 0.4879979786069233,
+    "f1_score": 0.5328546496044537,
+    "selective_em": 0.3710265763418447,
+    "selective_f1": 0.44040949123940476,
+    "coverage": 0.6465088857070664,
+    "selective_risk": 0.6289734236581552,
+    "hallucination_rate": 0.42248566961959355,
+    "auroc": 0.6428744173139065,
+    "auprc": 0.6237528001939887,
+    "avg_latency_ms": 0.050251580103962,
+    "avg_tokens": 417.9586456666386,
+    "n_answered": 7676,
+    "n_total": 11873
+  },
+  "SURE-RAG": {
+    "exact_match": 0.4878295291838625,
+    "f1_score": 0.5327283125371582,
+    "selective_em": 0.3708816252116161,
+    "selective_f1": 0.44030254652346285,
+    "coverage": 0.6467615598416575,
+    "selective_risk": 0.629118374788384,
+    "hallucination_rate": 0.42258106524287015,
+    "auroc": 0.6428744173139065,
+    "auprc": 0.6237528001939887,
+    "avg_latency_ms": 0.034928271636538784,
+    "avg_tokens": 418.13265392066035,
+    "n_answered": 7679,
+    "n_total": 11873
+  },
+  "ASCP-RAG": {
+    "exact_match": 0.5474606249473596,
+    "f1_score": 0.5810944644045261,
+    "selective_em": 0.4240702479338843,
+    "selective_f1": 0.49282620108039477,
+    "coverage": 0.48917712456834833,
+    "selective_risk": 0.5759297520661157,
+    "hallucination_rate": 0.3560606060606061,
+    "auroc": 0.6428744173139065,
+    "auprc": 0.6237528001939887,
+    "avg_latency_ms": 33.447945659126276,
+    "avg_tokens": 312.6568685252253,
+    "n_answered": 5808,
+    "n_total": 11873,
+    "stage_distribution": {
+      "1": 4341,
+      "2": 4250,
+      "3": 3282
+    }
+  }
+}

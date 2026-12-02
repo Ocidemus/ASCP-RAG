@@ -1,0 +1,10 @@
+# Generated cache
+data_cache/
+*.pkl
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.venv/
+venv/

@@ -1,0 +1,10 @@
+{
+  "total_calls": 11369,
+  "total_latency": 91413.423,
+  "avg_latency": 8.041,
+  "errors": 5,
+  "mode_counts": {
+    "ollama": 11364,
+    "extractive": 5
+  }
+}
